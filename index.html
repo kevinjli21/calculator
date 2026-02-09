@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <title>Calculator</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>Calculator</h1>
+        <h2>(Does not go well with negative numbers)</h2>
+        <div class="calculator-box">
+            <div class="output-box">
+                <p id="output">0</p>
+            </div>
+            <div class="button-box">
+                <button class = "number" onclick="changeOutput(7)">7</button>
+                <button class = "number" onclick="changeOutput(8)">8</button>
+                <button class = "number" onclick="changeOutput(9)">9</button>
+                <button class = "operator" onclick="changeOutput('+')">+</button>
+
+                <button class = "number" onclick="changeOutput(4)">4</button>
+                <button class = "number" onclick="changeOutput(5)">5</button>
+                <button class = "number" onclick="changeOutput(6)">6</button>
+                <button class = "operator" onclick="changeOutput('-')">-</button>
+
+                <button class = "number" onclick="changeOutput(1)">1</button>
+                <button class = "number" onclick="changeOutput(2)">2</button>
+                <button class = "number" onclick="changeOutput(3)">3</button>
+                <button class = "operator" onclick="changeOutput('*')">X</button>
+
+                <button class = "clear" onclick="clearOutput()">C</button>
+                <button class = "number" onclick="changeOutput(0)">0</button>
+                <button class = "operator" onclick="calculateResult()">=</button>
+                <button class = "operator" onclick="changeOutput('/')">/</button>
+
+            </div>
+        </div>
+        <script src="script.js"></script>
+
+    </body>
+</html>
